@@ -1,0 +1,12 @@
+[package]
+name = "sh-lib"
+version.workspace = true
+edition.workspace = true
+resolver = "3"
+
+[dev-dependencies]
+rstest = { workspace = true }
+
+[[example]]
+name = "report"
+path = "example/report.rs"
