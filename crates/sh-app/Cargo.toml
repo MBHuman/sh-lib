@@ -1,0 +1,12 @@
+[package]
+name = "sh-app"
+version.workspace = true
+edition.workspace = true
+resolver = "3"
+
+[[bin]]
+name = "sh-app"
+path = "src/main.rs"
+
+[dependencies]
+sh-lib = { workspace = true }
